@@ -1,0 +1,133 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.bg-gradient {
+  background: linear-gradient(to bottom, #83aeee, #ffffff);
+  min-height: 100vh;
+}
+
+.footer {
+  position: fixed;
+  z-index: 999;
+  bottom: 0;
+  width: 100%;
+}
+
+.toast {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 1055;
+}
+
+.upload-container {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.upload-box {
+  border: 2px dashed #d3d9df;
+  border-radius: 15px;
+  padding: 70px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.25s ease;
+  text-align: center;
+}
+
+.upload-box:hover {
+  border-color: #6c63ff;
+}
+
+.upload-box.dragging {
+  border-color: #0d6efd;
+  background-color: #f0f8ff;
+}
+
+.upload-content i {
+  display: block;
+}
+
+.upload-content p {
+  margin: 0;
+}
+
+.tooth {
+  position: relative;
+  width: 80px;
+  height: 100px;
+  background: #fff;
+  border-radius: 40% 40% 20% 20% / 40% 40% 20% 20%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin: 20px;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.tooth::before,
+.tooth::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 30px;
+  background: #fff;
+  border-radius: 50%;
+  bottom: -25px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.tooth::before {
+  left: 10px;
+  transform: rotate(-15deg);
+}
+
+.tooth::after {
+  right: 10px;
+  transform: rotate(15deg);
+}
+
+.tooth:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.tooth:hover::before,
+.tooth:hover::after {
+  transform: rotate(0deg) scale(1.1);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.cancel-button {
+  position: absolute;
+  top: 0;
+  right: 25%;
+}
+
+.action {
+  border: 1px solid transparent;
+  transition: all 0.3s ease-in-out;
+}
+
+.action:hover {
+  border-color: #0d6efd;
+  cursor: pointer;
+  transform: translateY(-3px);
+}
+
+.action span {
+  transition: transform 0.3s ease-in-out;
+}
+
+.action:hover span {
+  transform: scale(1.15);
+}
